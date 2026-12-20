@@ -1,0 +1,32 @@
+{
+  "name": "wavemaker",
+  "owner": {
+    "name": "Wavemaker",
+    "email": "hello@wavemaker.io"
+  },
+  "metadata": {
+    "description": "Generate and edit images, video, music, voice, sound effects, ads and HTML5 banners."
+  },
+  "plugins": [
+    {
+      "name": "wavemaker",
+      "source": "./",
+      "description": "Generate and edit images, video, music, voice, sound effects, ads and HTML5 banners.",
+      "version": "3.1.0",
+      "category": "design",
+      "homepage": "https://wavemaker.io",
+      "keywords": [
+        "image-generation",
+        "video-generation",
+        "music",
+        "voiceover",
+        "text-to-speech",
+        "sound-effects",
+        "ads",
+        "html5-banners",
+        "creative",
+        "mcp"
+      ]
+    }
+  ]
+}

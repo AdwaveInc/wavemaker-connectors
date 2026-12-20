@@ -1,0 +1,30 @@
+{
+  "name": "wavemaker",
+  "displayName": "Wavemaker",
+  "version": "3.1.0",
+  "description": "Generate and edit images, video, music, voice, sound effects, ads and HTML5 banners.",
+  "author": {
+    "name": "Wavemaker",
+    "email": "hello@wavemaker.io",
+    "url": "https://wavemaker.io"
+  },
+  "homepage": "https://wavemaker.io",
+  "repository": "https://github.com/AdwaveInc/wavemaker-connectors",
+  "license": "MIT",
+  "keywords": [
+    "image-generation",
+    "video-generation",
+    "music",
+    "voiceover",
+    "text-to-speech",
+    "sound-effects",
+    "ads",
+    "html5-banners",
+    "creative",
+    "mcp"
+  ],
+  "documentationUrl": "https://wavemaker.io/docs/mcp",
+  "supportUrl": "https://wavemaker.io/help",
+  "privacyPolicyUrl": "https://wavemaker.io/privacy",
+  "termsOfServiceUrl": "https://wavemaker.io/terms"
+}
