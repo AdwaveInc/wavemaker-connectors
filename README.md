@@ -83,8 +83,8 @@ OAuth 2.1 (PKCE and dynamic registration, scopes `read run write`). Without OAut
 | File | For |
 | --- | --- |
 | `.claude-plugin/` | Claude Code plugin and marketplace |
-| `.cursor-plugin/plugin.json` | Grok Build / Cursor plugin |
-| `.mcp.json` | The server connection both plugins use |
+| `.cursor-plugin/`, `mcp.json` | Grok Build / Cursor plugin and its server connection |
+| `.mcp.json` | Claude Code's server connection |
 | `gemini-extension.json` | Gemini CLI extension |
 | `skills/wavemaker/` | The skill: how to call the tools (also the ClawHub package) |
 | `server.json` | Official MCP Registry entry |

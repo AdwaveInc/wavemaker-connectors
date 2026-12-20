@@ -28,7 +28,5 @@
   "privacyPolicyUrl": "https://wavemaker.io/privacy",
   "termsOfServiceUrl": "https://wavemaker.io/terms",
   "publisher": "Wavemaker",
-  "logo": "icon.png",
-  "skills": "./skills/",
-  "mcpServers": "./.mcp.json"
+  "logo": "icon.png"
 }

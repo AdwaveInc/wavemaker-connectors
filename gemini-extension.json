@@ -4,7 +4,8 @@
   "description": "Generate and edit images, video, music, voice, sound effects, ads and HTML5 banners.",
   "mcpServers": {
     "wavemaker": {
-      "httpUrl": "https://api.wavemaker.io/mcp"
+      "type": "http",
+      "url": "https://api.wavemaker.io/mcp"
     }
   }
 }
