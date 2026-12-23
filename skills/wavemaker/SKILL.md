@@ -4,7 +4,7 @@ description: Create and edit images, video, music, voice and ads with Wavemaker,
 license: MIT
 compatibility: Needs Wavemaker's tools, through the MCP server (https://api.wavemaker.io/mcp, OAuth sign-in), the HTTP API or the wavemaker CLI.
 metadata:
-  version: "3.0.0"
+  version: "3.1.0"
   homepage: "https://wavemaker.io"
   mcp-server: "https://api.wavemaker.io/mcp"
 ---
@@ -51,7 +51,7 @@ Tell the user Wavemaker needs to be connected once, then give the step for their
 - ChatGPT: Plugins → + → Add custom MCP server → `https://api.wavemaker.io/mcp`, OAuth.
 - Codex: `codex mcp add wavemaker --url https://api.wavemaker.io/mcp`, then `codex mcp login wavemaker`.
 - Cursor: Settings → MCP → Add new MCP server → `https://api.wavemaker.io/mcp`, OAuth.
-- OpenClaw: `openclaw mcp add wavemaker --url https://api.wavemaker.io/mcp --transport streamable-http`, then `openclaw mcp login wavemaker`.
+- OpenClaw: `openclaw mcp add wavemaker --url https://api.wavemaker.io/mcp --transport streamable-http --auth oauth --oauth-scope "read run write"`, then `openclaw mcp login wavemaker`.
 - Hermes: add `wavemaker: {url: https://api.wavemaker.io/mcp, auth: oauth}` under `mcp_servers`, then `hermes mcp login wavemaker`.
 - Anything else that speaks MCP: the URL above, Streamable HTTP, OAuth.
 
